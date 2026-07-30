@@ -1,0 +1,54 @@
+CITATION: 42 CFR 405.371
+TITLE: Suspension, offset, and recoupment of Medicare payments to providers and suppliers of services
+SOURCE: eCFR, Title 42, Chapter IV, Part 405, Subpart C (current as of 2026)
+
+(a) General rules. Medicare payments to providers and suppliers may be:
+
+(1) Suspended, in whole or in part, by CMS or a Medicare contractor if CMS
+or the Medicare contractor possesses reliable information that an
+overpayment exists or that the payments to be made may not be correct,
+although additional information may be needed for a determination.
+
+(2) In cases of suspected fraud, suspended, in whole or in part, by CMS or a
+Medicare contractor if CMS or the Medicare contractor has consulted with
+the OIG, and, as appropriate, the Department of Justice, and determined
+that a credible allegation of fraud exists against a provider or supplier,
+unless there is good cause not to suspend payments.
+
+(3) Offset or recouped, in whole or in part, if the Medicare contractor or
+CMS has determined that the provider or supplier has been overpaid.
+
+(4) Suspended, in whole or in part, if the provider or supplier has been
+subject to a Medicaid payment suspension under 42 CFR 455.23(a)(1).
+
+(b) Good cause exceptions applicable to payment suspensions.
+
+(1) CMS may find good cause exists not to suspend payments, or not to
+continue to suspend payments, to an individual or entity against which
+there are credible allegations of fraud if:
+  (i) OIG or other law enforcement agency has specifically requested that a
+  payment suspension not be imposed because it may compromise or jeopardize
+  an investigation;
+  (ii) Beneficiary access to items or services would be so jeopardized by a
+  payment suspension as to cause a danger to life or health;
+  (iii) Other available remedies would more effectively or quickly protect
+  Medicare funds than a payment suspension; or
+  (iv) CMS determines that a payment suspension, or continuation of one, is
+  not in the best interests of the Medicare program.
+
+(2) Every 180 days after initiating a suspension based on credible
+allegations of fraud, CMS will evaluate whether good cause exists not to
+continue the suspension, and will request a certification from OIG or other
+law enforcement that the matter remains under investigation.
+
+(3) Good cause not to continue a fraud-based suspension is deemed to exist
+if the suspension has been in effect for 18 months without resolution of
+the investigation, except CMS may extend the suspension if the case has
+been referred to OIG for administrative action, or the Department of
+Justice submits a written request to continue the suspension based on the
+ongoing investigation.
+
+(c) Steps necessary for suspension of payment. Except as provided in
+paragraphs (d) and (e), CMS or the Medicare contractor suspends payments
+only after complying with the procedural requirements set forth at 42 CFR
+405.372.

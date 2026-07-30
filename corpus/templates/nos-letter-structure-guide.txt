@@ -1,0 +1,58 @@
+DOCUMENT TYPE: Internal drafting guidance (not a regulation -- do not cite
+this document itself as legal authority in a letter; cite the underlying
+CFR provisions instead).
+
+TITLE: Required structure and content elements of a Notice of Suspension
+(NOS) / Payment Suspension Letter
+
+Based on the notice requirements in 42 CFR 405.372(a) and the rebuttal
+opportunity in 42 CFR 405.374, a Payment Suspension Letter should include
+the following elements, in this order:
+
+1. Header: Provider/supplier legal name, NPI, Medicare ID (PTAN), and
+   mailing address as reflected in current PECOS enrollment data. Date of
+   letter. Case/reference number.
+
+2. Statement of intent: A clear statement that CMS (or the identified
+   Medicare contractor, acting under CMS direction per 42 CFR
+   405.372(a)(4) for fraud-based suspensions) intends to suspend, or is
+   suspending, payments to the provider/supplier, in whole or in part.
+
+3. Statutory and regulatory basis: Identify the specific basis for the
+   suspension (e.g., credible allegation of fraud under 42 CFR
+   405.371(a)(2), or reliable information of an overpayment under 42 CFR
+   405.371(a)(1)). Cite the exact CFR provision relied upon.
+
+4. Statement of reasons: A factual summary of the reasons for the
+   suspension -- referencing the specific allegations, evidence, or
+   analytic findings that support the action (complaint source and
+   substance, evidentiary findings, billing pattern anomalies, etc.),
+   without necessarily disclosing information that would compromise an
+   ongoing investigation.
+
+5. Effective date and duration: The date the suspension takes or took
+   effect, and a statement of the applicable duration limits under 42 CFR
+   405.372(d) (180 days generally, subject to extension; no fixed time
+   limit for fraud-based suspensions, which nonetheless remain temporary
+   pending resolution of the investigation).
+
+6. Rebuttal rights: A clear statement of the provider/supplier's right to
+   submit a rebuttal statement, the deadline (at least 15 days from the
+   date of notification, per 42 CFR 405.374(a), unless shortened or
+   extended for cause), and instructions for where and how to submit it.
+
+7. Disposition of suspended funds: A brief statement that suspended
+   payments will be applied first to any overpayment determined to be due,
+   per 42 CFR 405.372(e).
+
+8. Contact information: Name/office and contact details for questions
+   regarding the suspension.
+
+9. Signature block: Authorized CMS or Medicare contractor official.
+
+Tone and drafting notes: the letter must be factual, precise, and
+non-inflammatory. Every factual claim about the case should be traceable to
+a specific piece of evidence in the case record. Every regulatory citation
+must correspond to an actual provision retrieved from the current CFR --
+never state a citation number without having retrieved and confirmed its
+text.

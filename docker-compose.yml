@@ -1,0 +1,23 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: nos-letter-agent-db
+    environment:
+      POSTGRES_USER: nosuser
+      POSTGRES_PASSWORD: nos_dev_pw
+      POSTGRES_DB: nosletters
+    ports:
+      # Host port 5433, not 5432: this machine may already have another
+      # project's Postgres (e.g. fraud-case-summarizer) bound to 5432.
+      # Container-internal port stays 5432; only the host-side mapping changes.
+      - "5433:5432"
+    volumes:
+      - nos_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nosuser -d nosletters"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  nos_pg_data:

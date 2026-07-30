@@ -1,0 +1,36 @@
+[project]
+name = "nos-letter-agent"
+version = "0.1.0"
+description = "AI-assisted drafting tool for CMS Payment Suspension (NOS) Letters: pulls case data from source-system stand-ins, grounds regulatory language via Bedrock Knowledge Base RAG, and presents a validated draft for human review."
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy>=2.0.36",
+    "alembic>=1.14.0",
+    "psycopg2-binary>=2.9.10",
+    "pydantic>=2.9.2",
+    "pydantic-settings>=2.6.1",
+    "boto3>=1.35.0",
+    "python-dotenv>=1.0.1",
+    # Milestone 3: deterministic synthetic-data generation (names, addresses)
+    # standing in for FDOC Box / UCM / BIU / PECOS record content.
+    "faker>=30.0.0",
+    # Milestone 12: AgentCore's native Python agent framework.
+    "strands-agents>=0.1.0",
+    "bedrock-agentcore>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "httpx>=0.27.0",
+    "ruff>=0.7.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]

@@ -1,0 +1,64 @@
+CITATION: 42 CFR 405.372
+TITLE: Proceeding for suspension of payment
+SOURCE: eCFR, Title 42, Chapter IV, Part 405, Subpart C (current as of 2026)
+
+(a) Notice of intention to suspend.
+
+(1) General rule. Except as provided in paragraphs (a)(2) through (a)(4),
+if the Medicare contractor or CMS has determined that a suspension of
+payments under 405.371(a)(1) should be put into effect, the Medicare
+contractor must notify the provider or supplier of the intention to
+suspend payments, in whole or in part, and the reasons for making the
+suspension.
+
+(2) Failure to furnish information. The notice requirement does not apply
+if payments are suspended because the provider or supplier failed to
+submit information requested by the Medicare contractor needed to
+determine amounts due.
+
+(3) Harm to trust funds. A suspension may be imposed without prior notice
+if CMS or the contractor determines the Medicare Trust Funds would be
+harmed by giving prior notice.
+
+(4) Fraud. If the intended suspension involves credible allegations of
+fraud under 405.371(a)(2), CMS -- in consultation with OIG and, as
+appropriate, the Department of Justice -- determines whether to impose the
+suspension and whether prior notice is appropriate, directs the timing and
+content of the notification, and is the real party in interest responsible
+for the decision.
+
+(b) Rebuttal. If prior notice is required, the Medicare contractor must
+give the provider or supplier an opportunity for rebuttal in accordance
+with 42 CFR 405.374. If prior notice is not required, the contractor must,
+once the suspension is in effect, give the provider or supplier an
+opportunity to submit a rebuttal statement as to why the suspension should
+be removed.
+
+(c) Subsequent action. If a suspension is based on credible allegations of
+fraud, CMS or the Medicare contractor must take subsequent action to
+determine whether an overpayment exists; rescission of the suspension and
+issuance of a final overpayment determination may be delayed until
+resolution of the investigation.
+
+(d) Duration of suspension of payment.
+
+(1) General rule. Except as provided in paragraphs (d)(2) and (d)(3), a
+suspension of payment is limited to 180 days, starting with the date the
+suspension begins.
+
+(2) 180-day extension. An intermediary, a carrier, or, in cases of fraud,
+OIG or a law enforcement agency, may request a one-time extension of the
+suspension period for up to 180 additional days if unable to complete its
+investigation within the initial 180-day limit.
+
+(3) Exceptions to the time limits. The 180-day and extension time limits do
+not apply if the suspension is based on credible allegations of fraud under
+405.371(a)(2); however, such suspensions remain temporary and will not
+continue after resolution of the investigation, unless warranted by
+reliable evidence of an overpayment.
+
+(e) Disposition of suspended payments. Suspended payments are first applied
+to reduce or eliminate any overpayment (including interest under 42 CFR
+405.378), then applied to reduce any other obligation to CMS or HHS. Any
+excess is released to the provider or supplier absent a legal requirement
+to pay it to another entity.

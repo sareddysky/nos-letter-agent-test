@@ -1,0 +1,32 @@
+CITATION: 42 CFR 405.370
+TITLE: Definitions
+SOURCE: eCFR, Title 42, Chapter IV, Part 405, Subpart C (current as of 2026)
+
+(a) For purposes of this subpart, the following definitions apply:
+
+Credible allegation of fraud. A credible allegation of fraud is an allegation
+from any source, including but not limited to the following: (1) Fraud
+hotline tips verified by further evidence. (2) Claims data mining. (3)
+Patterns identified through provider audits, civil false claims cases, and
+law enforcement investigations. Allegations are considered to be credible
+when they have indicia of reliability.
+
+Fraud hotline tip. A complaint or other communication submitted through a
+fraud reporting phone number or a website intended for the same purpose,
+such as the Federal Government's HHS OIG Hotline or a health plan's fraud
+hotline.
+
+Medicare contractor. Unless the context otherwise requires, includes a
+fiscal intermediary, a carrier, a program safeguard contractor, a zone
+program integrity contractor, and a Part A/Part B Medicare administrative
+contractor.
+
+Resolution of an investigation. An investigation of credible allegations of
+fraud will be considered resolved when legal action is terminated by
+settlement, judgment, or dismissal, or when the case is closed or dropped
+because of insufficient evidence to support the allegations of fraud.
+
+Suspension of payment. The withholding of payment by a Medicare contractor
+from a provider or supplier of an approved Medicare payment amount before a
+determination of the amount of the overpayment exists, or until the
+resolution of an investigation of a credible allegation of fraud.
